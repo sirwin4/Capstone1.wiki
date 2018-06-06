@@ -1,4 +1,1 @@
-content
-code planning
-ideas
-extending to do more
+Movie Ratings for deciding whether to watch it in theaters or wait to see it at home
